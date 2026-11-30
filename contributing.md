@@ -45,7 +45,7 @@
 6. **💾 Save** the result with the export button
 
 <p align="center">
-  <a href="https://share.google/Baio8MAClD74dyeAP"><strong>⬇️ Download AI Logo Maker for Windows — Free</strong></a>
+  <a href="https://share.google/lPmQFfPCHkDhQwTKb"><strong>⬇️ Download AI Logo Maker for Windows — Free</strong></a>
 </p>
 
 > **⚠️ Note:** the first launch loads the model into memory, which takes 10–30 seconds. Later runs start instantly.
